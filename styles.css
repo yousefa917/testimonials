@@ -14,6 +14,21 @@ h1 {
     margin: 20px;
     text-align: center;
 }
+.intro,
+.theme {
+    color: white;
+    font-size: 18px;
+}
+.theme {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.feature-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 20px 20px;
+}
 ul {
   color: gold;            /* Property: Value; */
   font-size: 16px;        /* Property: Value; */
@@ -36,8 +51,29 @@ h2 {
 }
 
 .bg-turquoise {
-    background-color:red;
-
+    background-color: #B91C1C;
+    border: 5px solid gold;
+    padding: 20px;
+}
+.bg-turquoise h2,
+.cadet h3 {
+    color: gold;
+}
+.cadet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+.cadet {
+    padding: 12px;
+    background: rgba(46, 90, 136, 0.75);
+    border-radius: 8px;
+}
+.cadet audio {
+    width: 100%;
+}
+.page-nav {
+    margin-top: 20px;
 }
 
 img {

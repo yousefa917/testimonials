@@ -101,26 +101,19 @@ a{
 .veteran{
     height: 666.66px;
 }
+
 .project-images {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 20px;
-    width: 100%;
+    gap: 15px;
 }
 
 .project-images .feature-image {
-    width: 30%;
-    max-width: 450px;
-    height: 350px;
+    width: 300px;
+    height: 225px;
     object-fit: cover;
+    border-radius: 8px;
 }
 
-@media (max-width: 700px) {
-    .project-images .feature-image {
-        width: 100%;
-        max-width: 500px;
-        height: auto;
-    }
-}
 

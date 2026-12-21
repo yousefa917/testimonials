@@ -1,41 +1,107 @@
-/* Picture layout */
-.project-images {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    margin: 20px auto;
+
+/* GENERAL PAGE STYLING */
+
+body {
+    background-color: #2E5A88;
 }
 
-.project-images .feature-image {
-    width: 280px;
-    height: 210px;
-    object-fit: contain;
-    background-color: white;
-    padding: 5px;
-    box-sizing: border-box;
-    border: 3px solid gold;
-    border-radius: 10px;
-    margin: 0;
+/* PARAGRAPHS */
+
+p {
+    color: gold;
+    font-size: 24px;
 }
 
-/* Keep the cover content stacked vertically */
+/* MAIN HEADING */
+
+h1 {
+    color: #FFD700;
+    border: solid;
+    border-width: 5px;
+    border-radius: 15px;
+    border-color: gold;
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+/* INTRODUCTION AND THEME */
+
+.intro,
+.theme {
+    color: white;
+    font-size: 18px;
+}
+
+.theme {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* SECONDARY HEADINGS */
+
+h2 {
+    color: gold;
+}
+
+/* LISTS */
+
+ul {
+    color: gold;
+    font-size: 16px;
+}
+
+li {
+    color: gold;
+    font-size: 34px;
+}
+
+/* LINKS */
+
+a {
+    color: gold;
+}
+
+/* IMAGE SIZES */
+
+.lg-img {
+    width: 750px;
+}
+
+.thumb {
+    width: 175px;
+}
+
+/* BACKGROUND SECTIONS */
+
+.bg-red {
+    background-color: #4B75FF;
+    border-style: solid;
+    border-width: 5px;
+}
+
+.bg-turquoise {
+    background-color: #B91C1C;
+    border: 5px solid gold;
+    padding: 20px;
+}
+
+.bg-turquoise h2,
+.cadet h3 {
+    color: gold;
+}
+
+/* COVER SECTION */
+
 .cover {
     display: flex;
     flex-direction: column;
     align-items: center;
+    width: 100%;
 }
 
-/* Adjust pictures for smaller screens */
-@media (max-width: 700px) {
-    .project-images .feature-image {
-        width: 100%;
-        max-width: 350px;
-        height: auto;
-    }
-}
-/* All three project pictures */
+/* PROJECT PICTURES */
+
 .project-images {
     display: flex;
     justify-content: center;
@@ -57,11 +123,63 @@
     margin: 0;
 }
 
-/* Mobile screen adjustment */
+/* OTHER IMAGE CLASSES */
+
+.yemen {
+    height: 504.64px;
+}
+
+.increaselion {
+    height: 888.88px;
+}
+
+.veteran {
+    height: 666.66px;
+}
+
+/* CADET AUDIO AND GRID */
+
+.cadet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.cadet {
+    padding: 12px;
+    background: rgba(46, 90, 136, 0.75);
+    border-radius: 8px;
+}
+
+.cadet audio {
+    width: 100%;
+}
+
+/* PAGE NAVIGATION */
+
+.page-nav {
+    margin-top: 20px;
+}
+
+/* SMALLER SCREEN ADJUSTMENTS */
+
 @media (max-width: 700px) {
     .project-images .feature-image {
         width: 100%;
         max-width: 350px;
         height: auto;
     }
+
+    p {
+        font-size: 18px;
+    }
+
+    li {
+        font-size: 22px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
 }
+
